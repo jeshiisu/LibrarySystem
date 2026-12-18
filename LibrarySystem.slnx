@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BookLibraryData/BookLibraryData.csproj" Id="dd93b9ba-8292-4e86-8853-0c0f3ea5c425" />
+  <Project Path="../program/BookLibrary.csproj" Id="69581350-d2a7-4b45-a715-03b22c50714b" />
+  <Project Path="BookLogic/BookLogic.csproj" />
+</Solution>
